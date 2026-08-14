@@ -7,6 +7,8 @@
 [![Profile views](https://komarev.com/ghpvc/?username=dakshdoesdev&style=flat&color=0891b2)](https://github.com/dakshdoesdev)
 [![GitHub](https://img.shields.io/badge/GitHub-dakshdoesdev-111827?style=flat&logo=github)](https://github.com/dakshdoesdev)
 [![Location](https://img.shields.io/badge/Haryana-India-0f766e?style=flat)](https://github.com/dakshdoesdev)
+[![Pronouns](https://img.shields.io/badge/Pronouns-he%2Fhim-334155?style=flat)](https://github.com/dakshdoesdev)
+[![Time zone](https://img.shields.io/badge/Timezone-GMT%2B5%3A30-0f172a?style=flat)](https://github.com/dakshdoesdev)
 
 </div>
 
@@ -20,6 +22,12 @@ I like projects that connect hardware, desktop Linux, AI, and useful interfaces.
 - **AI prototypes:** edge triage, visual reasoning, SRE simulations, and practical ML demos.
 - **Frontend/product work:** clean React apps with real workflows, not just landing pages.
 - **Systems scripting:** Bash, Rust, Python, Tauri, and toolchains that can be cloned and run.
+
+## Profile Bio
+
+```text
+Student developer building Linux tools, AI prototypes, and practical systems.
+```
 
 ## Featured Work
 
