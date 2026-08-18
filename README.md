@@ -63,8 +63,8 @@ React interfaces           [#######....]
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=dakshdoesdev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Daksh's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dakshdoesdev&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=dakshdoesdev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Daksh's GitHub stats" />
+<img height="165" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=dakshdoesdev&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 </div>
 
