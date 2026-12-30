@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="250" viewBox="0 0 288 250" font-family="Arial,Liberation Sans,sans-serif">
+<title>Dreaming Memory Lab</title>
+<defs>
+  <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".95" fill="#20314e"/></pattern>
+</defs>
+<rect width="100%" height="100%" rx="15" fill="#080e1e"/>
+<rect width="100%" height="100%" rx="15" fill="url(#grid)"/>
+
+<g transform="translate(144 62)">
+<path d="M-66 0L0 -22L66 0L0 22Z" fill="#101f3a" stroke="#93b7ff" stroke-width="1.5"/>
+<path d="M-49 0l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-44 -1.68l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-39 -3.36l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-34 -5.04l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-29 -6.72l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-24 -8.4l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-19 -10.08l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-14 -11.76l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-9 -13.44l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/></g><g transform="translate(144 48)">
+<path d="M-66 0L0 -22L66 0L0 22Z" fill="#101f3a" stroke="#93b7ff" stroke-width="1.5"/>
+<path d="M-49 0l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-44 -1.68l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-39 -3.36l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-34 -5.04l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-29 -6.72l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-24 -8.4l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-19 -10.08l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-14 -11.76l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-9 -13.44l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/></g><g transform="translate(144 34)">
+<path d="M-66 0L0 -22L66 0L0 22Z" fill="#101f3a" stroke="#84efd3" stroke-width="1.5"/>
+<path d="M-49 0l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-44 -1.68l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-39 -3.36l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-34 -5.04l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-29 -6.72l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-24 -8.4l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-19 -10.08l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-14 -11.76l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/><path d="M-9 -13.44l40 13" fill="none" stroke="#93b7ff" stroke-width="1"/></g>
+<rect y="96" width="288" height="139" fill="#0c1529"/>
+<path d="M0 222H288V235Q288 250 273 250H15Q0 250 0 235Z" fill="#0c1529"/>
+<path d="M0 96H288" fill="none" stroke="#2b405f" stroke-width="1"/><path d="M255 126l12 -12m-11 0h11v11" fill="none" stroke="#93b7ff" stroke-width="1.8"/>
+<text x="17" y="126" fill="#93b7ff" font-size="13" font-family="ui-monospace,Consolas,Liberation Mono,monospace" letter-spacing="1">PAPER QA  /  SMALL PILOT</text>
+
+<text x="16" y="159" fill="#ecf3ff" font-size="22" font-weight="bold">Dreaming Memory Lab</text>
+
+<text x="17" y="184" fill="#c4d2eb" font-size="16" >Compressed memory raised</text>
+<text x="17" y="206" fill="#c4d2eb" font-size="16" >literal rubric passes from 5/12</text>
+<text x="17" y="228" fill="#c4d2eb" font-size="16" >to 10/12. Replay added none.</text>
+
+</svg>

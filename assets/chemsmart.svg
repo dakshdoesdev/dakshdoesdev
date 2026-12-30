@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="250" viewBox="0 0 288 250" font-family="Arial,Liberation Sans,sans-serif">
+<title>ChemSmart Academy</title>
+<defs>
+  <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".95" fill="#20314e"/></pattern>
+</defs>
+<rect width="100%" height="100%" rx="15" fill="#080e1e"/>
+<rect width="100%" height="100%" rx="15" fill="url(#grid)"/>
+
+<path d="M72 14H216V82H72ZM72 30H216M110 30V82M121 41H154V71H121ZM164 41H205V53H164ZM164 61H205V71H164Z" fill="none" stroke="#93b7ff" stroke-width="1.6"/><path d="M80 42H99M80 51H94M80 60H97M128 64V56M137 64V50M146 64V45" fill="none" stroke="#84efd3" stroke-width="3"/><circle cx="82" cy="22" r="2" fill="#84efd3"/><circle cx="89" cy="22" r="2" fill="#93b7ff"/>
+<rect y="96" width="288" height="139" fill="#0c1529"/>
+<path d="M0 222H288V235Q288 250 273 250H15Q0 250 0 235Z" fill="#0c1529"/>
+<path d="M0 96H288" fill="none" stroke="#2b405f" stroke-width="1"/><path d="M255 126l12 -12m-11 0h11v11" fill="none" stroke="#93b7ff" stroke-width="1.8"/>
+<text x="17" y="126" fill="#93b7ff" font-size="13" font-family="ui-monospace,Consolas,Liberation Mono,monospace" letter-spacing="1">FREELANCE  /  REACT</text>
+
+<text x="16" y="159" fill="#ecf3ff" font-size="22" font-weight="bold">ChemSmart Academy</text>
+
+<text x="17" y="184" fill="#c4d2eb" font-size="16" >Student and teacher dashboards</text>
+<text x="17" y="206" fill="#c4d2eb" font-size="16" >for a coaching centre. The public</text>
+<text x="17" y="228" fill="#c4d2eb" font-size="16" >prototype uses sample data.</text>
+
+</svg>
