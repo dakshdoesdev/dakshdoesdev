@@ -1,114 +1,110 @@
+<img width="100%" src="assets/identity.svg" alt="Daksh Verma · Dux · Panipat, India">
+
 <div align="center">
-  <img src="assets/dux-profile-banner.svg" width="100%" alt="Daksh Verma — AI-assisted product builder. Build with curiosity. Verify with evidence.">
+
+**Applied AI research & software development** · Panipat, India
+
+I’m Daksh, or Dux. I started with an Arduino robot that followed a black line. Today I build learning tools, run experiments on AI memory and make my Linux desktop work across devices.
+
+[Projects](#built-shipped-shared) · [Experience](#experience) · [LinkedIn](https://www.linkedin.com/in/dakshverma0025/)
+
 </div>
 
-I'm **Daksh (Dux)**, a BCA student specialising in Artificial Intelligence & Machine Learning at Chitkara University, India. I build applied AI products, experimental systems and Linux developer tools.
+<img width="100%" src="assets/divider.svg" alt="">
 
-My approach is **AI-assisted development with human ownership**: I use coding agents and multi-agent workflows for rapid implementation, while taking responsibility for product decisions, specification, review, testing and documentation. I'm strengthening the programming fundamentals behind everything I build.
+## Identity, with signal
 
-[Selected work](#selected-work) · [Experience](#experience) · [Research](#independent-research) · [Connect](#connect)
+| What I bring | What I’m learning |
+| --- | --- |
+| I’ve pitched websites to shop owners in person, built prototypes with hackathon teams and delivered freelance interfaces. | C, Python, data structures and algorithms, ML fundamentals and interface design in Figma. |
 
----
+On Linux, I split work across coding agents, review their changes together and test the user flow. I write setup instructions and document what still needs work so the next person can run the project.
 
-## Selected work
+<img width="100%" src="assets/divider.svg" alt="">
 
-### Recall — a voice-first AI maths companion
+## What moves the work
 
-<a href="https://github.com/dakshdoesdev/sarvam-ai/releases/tag/recall-v3-demo"><img src="https://raw.githubusercontent.com/dakshdoesdev/sarvam-ai/main/docs/screenshots/hero-home-1280.png" width="100%" alt="Recall's playful NCERT mathematics learning interface — click to watch the product demo"></a>
+<img width="100%" src="assets/focus.svg" alt="Adaptive Sleep Replay · Recall · Dreaming Memory Lab">
 
-**Solo Sarvam Year-End Hackathon submission.** A learning prototype that combines guided maths practice, a voice companion, editable captions, learning memory and teacher-confirmed plans.
+**[Adaptive Sleep Replay](https://github.com/dakshdoesdev/adaptive-sleep-replay/blob/research/adaptive-sleep-replay/RESEARCH_STATE.md)**  
+When should a model revisit old examples? In two pilot runs, earlier replay helped on older tasks but hurt performance on the newest one. My unpublished research tracks both sides of that trade-off.
 
-The repository documents **78 original practice checks across 13 Class XII chapters**, 2 Class X topics and 47 automated tests. The project is a prototype, not a claim of full syllabus mastery or proven learning outcomes.
+**[Recall](https://github.com/dakshdoesdev/sarvam-ai) · [Watch the 64-second demo](https://github.com/dakshdoesdev/sarvam-ai/releases/tag/recall-v3-demo)**  
+My solo Sarvam Year-End Hackathon project guides students through NCERT maths with hints, voice support and follow-up practice. It includes 78 practice checks across 13 Class XII chapters.
 
-`Python` · `JavaScript` · `SQLite` · `Sarvam AI`
+**[Dreaming Memory Lab](https://github.com/dakshdoesdev/ai-dreaming-memory/blob/main/artifacts/RESULTS.md)**  
+In a small pilot, compressed memories improved a research agent’s score from 5 to 10 out of 12 checks. Adding replay cost more tokens and left the score unchanged.
 
-[Source & setup](https://github.com/dakshdoesdev/sarvam-ai) · [Watch the product demo](https://github.com/dakshdoesdev/sarvam-ai/releases/tag/recall-v3-demo)
+<img width="100%" src="assets/divider.svg" alt="">
 
-### More projects worth exploring
+## The tools behind the signal
 
-| Project | What it does |
-| :--- | :--- |
-| **[OnCall Gym](https://github.com/dakshdoesdev/oncall-gym)** · Team | An incident-response training and evaluation environment for AI agents, with a shared 11-action interface and tiered simulation. [Reference demo](https://huggingface.co/spaces/Madhav189/SystemTruth) |
-| **[KilnWatch](https://github.com/dakshdoesdev/spaceai)** · Hackathon | A satellite-edge computer vision prototype that detects brick kilns before transmitting compact review evidence. [Demo](https://klinwatchbrick.streamlit.app/) |
-| **[Tablet Sunshine](https://github.com/dakshdoesdev/tablet-sun)** · Linux | A practical, reversible Hyprland second-screen toolkit using Sunshine and Moonlight, with recovery and rollback support. |
-| **[ChemSmart Academy](https://github.com/dakshdoesdev/academy-smart-ui-design)** · UI prototype | A React student and teacher dashboard for coaching workflows, built with mock data. |
-| **[Face Blur Whitelist](https://github.com/dakshdoesdev/face-blur-whitelist)** · Computer vision | A local OpenCV/FFmpeg editing prototype that keeps a reference person visible while blurring other detected faces. |
+<img width="100%" src="assets/tools.svg" alt="Languages and notebooks used across my repositories">
 
-## Independent research
+<p align="center">PyTorch · OpenCV · React · FastAPI · Flutter · SQLite · Docker · Git · Hyprland · Figma</p>
 
-### Adaptive Sleep Replay
+<img width="100%" src="assets/divider.svg" alt="">
 
-**When is replay worth its cost?** Investigating forgetting-triggered consolidation in continual learning under constrained compute and memory budgets.
+## Built, shipped, shared
 
-I design matched-budget experiments, inspect paired interventions, audit logs and document negative results. The working manuscript is **unpublished and in preparation**; the experiments have not established a validated adaptive replay controller.
+<img width="100%" src="assets/projects.svg" alt="Recall, OnCall Gym, KilnWatch, ChemSmart and N.Planter">
 
-`PyTorch` · `ResNet-18` · `Split-CIFAR-10` · `Experiment evaluation`
+<img width="100%" src="assets/timeline.svg" alt="First visible repository commits from July 2025 through December 2026">
 
-[Active research branch](https://github.com/dakshdoesdev/adaptive-sleep-replay/tree/research/adaptive-sleep-replay) · [Research state & evidence](https://github.com/dakshdoesdev/adaptive-sleep-replay/blob/research/adaptive-sleep-replay/RESEARCH_STATE.md)
+*Timeline dates reflect repository history. Competition dates appear below.*
 
-### Dreaming Memory Research Lab
+| Project | What I worked on |
+| --- | --- |
+| [OnCall Gym](https://github.com/dakshdoesdev/oncall-gym) | **Team finalist · Meta PyTorch OpenEnv Hackathon × Scaler School of Technology, Bengaluru.** I helped design the actions and evaluation for agents handling simulated service outages. |
+| [KilnWatch](https://github.com/dakshdoesdev/spaceai) | **Liquid AI × DPhi Space AI in Space Hackathon.** A local prototype that finds possible brick kilns in satellite imagery and sends selected crops for review. |
+| [ChemSmart Academy](https://github.com/dakshdoesdev/academy-smart-ui-design) | **Freelance work.** Student and teacher dashboards for a chemistry coaching centre. The public React prototype uses sample data. |
+| [TerraStride](https://github.com/dakshdoesdev/terra-stride) | **Hackathon prototype.** A Flutter game where simulated runs capture territory on a city map. |
+| [N.Planter](https://github.com/dakshdoesdev/n-planter) | **Hackathon prototype · IIT Bombay.** A Flutter interface for scheduling runs and previewing a robot’s route with simulated data. |
+| [AICatModel](https://github.com/dakshdoesdev/AICatModel) | **Learning ML.** I explored how gradients work with Micrograd and trained a PyTorch classifier to distinguish cats from other CIFAR-10 images. |
+| [Tablet Sunshine](https://github.com/dakshdoesdev/tablet-sun) | **Linux tooling.** I use Sunshine and Moonlight to turn a tablet into a second Hyprland display and restore my setup when I disconnect. |
 
-An evidence-grounded research-agent memory experiment comparing lexical RAG, compressed memories and synthetic replay. A small documented pilot improved rubric coverage with consolidation, but found no additional gain from replay; the cost and scoring limitations are recorded.
+<img width="100%" src="assets/divider.svg" alt="">
 
-`Python` · `SQLite` · `RAG` · `Agent evaluation`
+## Momentum, made visible
 
-[Source](https://github.com/dakshdoesdev/ai-dreaming-memory) · [Pilot results & audit](https://github.com/dakshdoesdev/ai-dreaming-memory/blob/main/artifacts/RESULTS.md)
+<img width="100%" src="assets/stats.svg" alt="30 December 2026 snapshot · 24 public repos · 1 star · 146 contributions · 6 followers">
+
+## The trail behind the work
+
+<img width="100%" src="assets/activity.svg" alt="Daily commits across 24 public repositories through 30 December 2026">
+
+*The grid counts commits across public repositories, including team activity. The profile totals above come from my December 2026 snapshot.*
+
+<img width="100%" src="assets/divider.svg" alt="">
 
 ## Experience
 
-**Freelance web development · Madrop**
+**Freelance web development · Madrop**  
+I walked into local shops, asked owners what customers needed to find online, pitched websites and built them. I also worked with clients online in English. ChemSmart is one example I can share publicly.
 
-I approached local businesses in person, discussed their requirements, pitched websites and delivered web solutions. I also worked on online client projects and communicated requirements and design decisions in English. Some client work cannot be shared publicly, so I focus this portfolio on projects and prototypes I can disclose.
+**Cropper · National Innovation Awards, PIET · 2024**  
+Our team, Agritech Pioneers, received the **First School Consolation Prize of ₹11,000** for a grass-cutting robot concept. I worked on the controller interface and presented the project.
 
-**Hackathons & robotics**
+**Line-following robot · Mechanzo League · 2023**  
+I wrote the Arduino code for our robot. Team Betatron qualified at the Rewari zonals and went on to represent our school at Techfest IIT Bombay.
 
-- **November 2024 — National Innovation Awards, PIET:** First School Consolation Prize, ₹11,000 as Team Agritech Pioneers for **Cropper**, a grass-cutting/agricultural robotics concept. My contributions included application/controller design and presentation.
-- **December 2023 — Mechanzo League / Kreativity League:** National-level qualifier as Team Betatron; represented PIET NFL at Techfest IIT Bombay. Early hands-on robotics experience included a black-line-following robot.
-- **2024 — STEMpreneur, IIT Delhi:** National presentation roster, Team SP-043.
-- **February 2024 — Science Conclave, I.B. (PG) College, Panipat:** Second Consolation Prize in the physics model exhibition.
-- **2026:** Built AI products and experiments for Sarvam, OpenEnv and Space AI hackathons.
+**Physics model exhibition · Science Conclave 2024**  
+Second Consolation Prize at I.B. (PG) College, Panipat.
 
-## How I build
+## Education
 
-```text
-Understand the problem → Define scope and architecture
-        ↓
-Design the experience → Coordinate AI coding agents
-        ↓
-Review changes → Run tests → Debug and validate
-        ↓
-Document the system → Demo it → Collect feedback
-```
+**Chitkara University** · BCA in Artificial Intelligence & Machine Learning · 2026–2029 (expected)
 
-- **Agentic development:** multi-agent orchestration, task decomposition, context management and iterative review on my Linux development environment.
-- **Product engineering:** prototyping, requirements, Figma, responsive interfaces, documentation and reproducible setup.
-- **Research practice:** experiment design, baseline comparisons, evidence tracking and transparent limitations.
-- **Communication:** client discovery, pitching, collaboration and explaining technical projects in English.
+**PIET Sanskriti Senior Secondary School, NFL Township, Panipat** · Science
 
-### Tools I work with
-
-**AI & evaluation:** LLM APIs · PyTorch · RAG · prompt design · agent evaluation · computer vision
-
-**Development & design:** Git / GitHub · Linux / Hyprland · Docker · Figma · React · FastAPI · SQLite
-
-**Currently strengthening:** C · Python · data structures & algorithms · backend and frontend fundamentals · mathematics for ML · UI/UX design
-
-I distinguish between tools I've used to build and the fundamentals I'm still learning. AI-assisted implementation is part of my workflow, not a substitute for understanding the system.
-
-## More experiments
-
-- **Linux:** [Multi-Device Orchestration](https://github.com/dakshdoesdev/Multi-Device-Orchestration) · [Tablet VNC Manager](https://github.com/dakshdoesdev/Laptop-Tablet-VNC-) · [Laptop GPU Passthrough](https://github.com/dakshdoesdev/Laptop-VM-GPU-PASSTHROUGH)
-- **AI learning:** [MineMind](https://github.com/dakshdoesdev/MineMind) (behavioral-cloning pipeline; no trained agent benchmark yet) · [CatNet & Micrograd experiments](https://github.com/dakshdoesdev/AICatModel)
-- **Design:** [N.Planter](https://github.com/dakshdoesdev/n-planter) (simulated Flutter interface) · [TerraStride](https://github.com/dakshdoesdev/terra-stride) (simulated game prototype)
-
-Coursework and early practice repositories are kept separate from my featured portfolio.
-
-## Connect
-
-I'm looking to collaborate on thoughtful AI products, developer tools, research experiments and ambitious hackathon projects.
-
-**[LinkedIn ↗](https://www.linkedin.com/in/dakshverma0025/)**
+<img width="100%" src="assets/divider.svg" alt="">
 
 <div align="center">
-  <sub>Curiosity → Experiment → Evidence → Better systems.</sub>
+
+**Have an idea you’d like to test?**
+
+I’m open to freelance projects, internships and hackathon teams. Send me the problem you’re trying to solve and what you’d like the first demo to do.
+
+**[Connect on LinkedIn](https://www.linkedin.com/in/dakshverma0025/)**
+
 </div>
